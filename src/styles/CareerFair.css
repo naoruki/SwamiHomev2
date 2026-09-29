@@ -1,0 +1,955 @@
+/* =========================================
+   SWAMI HOME
+   ITE CAREER FAIR 2026
+========================================= */
+
+.ite-career-page {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  background: #f7f9fb;
+  color: #26394b;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.ite-career-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.ite-career-hero {
+  width: 100%;
+
+  padding: 68px 24px 72px;
+
+  background: linear-gradient(
+    120deg,
+    #153f60 0%,
+    #1d5d79 55%,
+    #2b7d8d 100%
+  );
+
+  color: #ffffff;
+}
+
+.ite-career-hero-content {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO TAG
+========================================= */
+
+.ite-career-tag {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 17px;
+
+  padding: 7px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  color: #ffffff;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+.ite-career-hero h1 {
+  max-width: 760px;
+
+  margin: 0 0 15px;
+
+  color: #ffffff;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(2.5rem, 5vw, 4rem);
+
+  font-weight: 750;
+
+  line-height: 1.08;
+
+  letter-spacing: -1px;
+}
+
+
+/* =========================================
+   HERO TEXT
+========================================= */
+
+.ite-career-hero-text {
+  max-width: 700px;
+
+  margin: 0 0 28px;
+
+  color: rgba(255, 255, 255, 0.91);
+
+  font-size: 1.03rem;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================
+   EVENT DETAILS
+========================================= */
+
+.ite-career-event-details {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 24px;
+}
+
+.ite-career-event-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #ffffff;
+
+  font-size: 0.94rem;
+
+  font-weight: 600;
+}
+
+.ite-career-event-item svg {
+  flex-shrink: 0;
+
+  color: #c7edf2;
+}
+
+
+/* =========================================
+   JOB SECTION
+========================================= */
+
+.ite-career-jobs-section {
+  padding: 68px 0 85px;
+
+  background: #f7f9fb;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ite-career-section-heading {
+  max-width: 700px;
+
+  margin: 0 auto 40px;
+
+  text-align: center;
+}
+
+.ite-career-eyebrow {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #28728e;
+
+  font-size: 0.75rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+
+  text-transform: uppercase;
+}
+
+.ite-career-section-heading h2 {
+  margin: 0 0 11px;
+
+  color: #183e5d;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+
+  font-weight: 750;
+
+  line-height: 1.2;
+}
+
+.ite-career-section-heading p {
+  margin: 0;
+
+  color: #71808e;
+
+  font-size: 0.97rem;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================
+   JOB GRID
+========================================= */
+
+.ite-career-job-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+
+  align-items: start;
+}
+
+
+/* =========================================
+   JOB CARD
+========================================= */
+
+.ite-career-job-card {
+  width: 100%;
+
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e1e7eb;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 6px 22px rgba(23, 62, 92, 0.06);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.ite-career-job-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #cbdce4;
+
+  box-shadow:
+    0 13px 30px rgba(23, 62, 92, 0.1);
+}
+
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.ite-career-job-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 15px;
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.ite-career-job-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eaf4f7;
+
+  color: #286f8a;
+}
+
+
+/* =========================================
+   JOB TITLE
+========================================= */
+
+.ite-career-job-heading {
+  margin-bottom: 0;
+}
+
+.ite-career-job-heading h3 {
+  margin: 0;
+
+  color: #203f57;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 1.2rem;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+.ite-career-job-subtitle {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #788692;
+
+  font-size: 0.9rem;
+
+  font-weight: 500;
+}
+
+
+/* =========================================
+   JOB META
+========================================= */
+
+.ite-career-job-meta {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-top: 16px;
+}
+
+
+/* =========================================
+   SALARY
+========================================= */
+
+.ite-career-salary {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  background: #edf7f1;
+
+  color: #31714f;
+
+  font-size: 0.87rem;
+}
+
+.ite-career-salary strong {
+  font-weight: 700;
+}
+
+
+/* =========================================
+   SHIFT
+========================================= */
+
+.ite-career-extra {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  background: #fff4dd;
+
+  color: #88631d;
+
+  font-size: 0.81rem;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   VIEW DETAILS BUTTON
+========================================= */
+
+.ite-career-toggle {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-top: 21px;
+
+  padding: 11px 13px;
+
+  border: 1px solid #d7e2e8;
+
+  border-radius: 8px;
+
+  background: #f7fafb;
+
+  color: #27647d;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 0.88rem;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.ite-career-toggle:hover {
+  background: #eef5f7;
+
+  border-color: #bdd2dc;
+
+  color: #1f586f;
+}
+
+.ite-career-toggle-open {
+  background: #eef5f7;
+
+  border-color: #bfd3dc;
+}
+
+
+/* =========================================
+   EXPANDABLE CONTENT
+========================================= */
+
+.ite-career-details {
+  display: grid;
+
+  grid-template-rows: 0fr;
+
+  opacity: 0;
+
+  transition:
+    grid-template-rows 0.35s ease,
+    opacity 0.25s ease;
+}
+
+.ite-career-details-open {
+  grid-template-rows: 1fr;
+
+  opacity: 1;
+}
+
+.ite-career-details-inner {
+  overflow: hidden;
+}
+
+.ite-career-details-open
+.ite-career-details-inner {
+  padding-top: 21px;
+}
+
+
+/* =========================================
+   RESPONSIBILITY TITLE
+========================================= */
+
+.ite-career-responsibility-title {
+  margin: 0 0 13px;
+
+  padding-top: 19px;
+
+  border-top: 1px solid #e8edf0;
+
+  color: #40566a;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 0.93rem;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   DUTY LIST
+========================================= */
+
+.ite-career-duty-list {
+  margin: 0;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.ite-career-duty-list li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 7px;
+
+  margin-bottom: 10px;
+
+  color: #647380;
+
+  font-size: 0.88rem;
+
+  line-height: 1.55;
+}
+
+.ite-career-duty-list li:last-child {
+  margin-bottom: 0;
+}
+
+.ite-career-duty-list li svg {
+  flex-shrink: 0;
+
+  margin-top: 4px;
+
+  color: #35809a;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.ite-career-cta {
+  padding: 62px 24px;
+
+  background: #eaf2f5;
+
+  border-top: 1px solid #dae6eb;
+
+  text-align: center;
+}
+
+.ite-career-cta-inner {
+  max-width: 730px;
+}
+
+.ite-career-cta-eyebrow {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #27748d;
+
+  font-size: 0.75rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+
+  text-transform: uppercase;
+}
+
+.ite-career-cta h2 {
+  margin: 0 0 13px;
+
+  color: #1d415c;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(1.8rem, 4vw, 2.35rem);
+
+  font-weight: 750;
+}
+
+.ite-career-cta p {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  color: #667783;
+
+  font-size: 0.96rem;
+
+  line-height: 1.65;
+}
+
+.ite-career-organisation {
+  margin-top: 18px;
+
+  color: #34566c;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .ite-career-job-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ite-career-hero {
+    padding: 56px 22px 62px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .ite-career-container {
+    width: calc(100% - 28px);
+  }
+
+
+  .ite-career-hero {
+    padding:
+      44px 18px
+      48px;
+  }
+
+
+  .ite-career-tag {
+    margin-bottom: 14px;
+
+    font-size: 0.69rem;
+  }
+
+
+  .ite-career-hero h1 {
+    font-size: 2.05rem;
+
+    letter-spacing: -0.5px;
+  }
+
+
+  .ite-career-hero-text {
+    margin-bottom: 23px;
+
+    font-size: 0.93rem;
+  }
+
+
+  .ite-career-event-details {
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+
+  .ite-career-event-item {
+    font-size: 0.87rem;
+  }
+
+
+  .ite-career-jobs-section {
+    padding:
+      48px 0
+      58px;
+  }
+
+
+  .ite-career-section-heading {
+    margin-bottom: 28px;
+
+    text-align: left;
+  }
+
+
+  .ite-career-section-heading h2 {
+    font-size: 1.75rem;
+  }
+
+
+  .ite-career-section-heading p {
+    font-size: 0.91rem;
+  }
+
+
+  .ite-career-job-grid {
+    gap: 17px;
+  }
+
+
+  .ite-career-job-card {
+    padding: 20px 17px;
+
+    border-radius: 12px;
+  }
+
+
+  .ite-career-job-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+
+  .ite-career-job-heading h3 {
+    font-size: 1.05rem;
+  }
+
+
+  .ite-career-salary {
+    font-size: 0.84rem;
+  }
+
+
+  .ite-career-extra {
+    font-size: 0.78rem;
+  }
+
+
+  .ite-career-toggle {
+    margin-top: 18px;
+
+    padding: 10px 12px;
+
+    font-size: 0.85rem;
+  }
+
+
+  .ite-career-duty-list li {
+    font-size: 0.84rem;
+
+    line-height: 1.5;
+  }
+
+
+  .ite-career-cta {
+    padding:
+      48px 18px;
+  }
+
+
+  .ite-career-cta h2 {
+    font-size: 1.7rem;
+  }
+
+}
+/* =========================================
+   REGISTER INTEREST BUTTON
+========================================= */
+
+.ite-career-register-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 24px;
+
+  padding: 13px 24px;
+
+  border-radius: 9px;
+
+  background: #1f6280;
+
+  color: #ffffff;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.ite-career-register-button:hover {
+  background: #174f69;
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 18px rgba(31, 98, 128, 0.2);
+}
+
+.ite-career-register-button:active {
+  transform: translateY(0);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .ite-career-register-button {
+    width: 100%;
+
+    padding: 12px 18px;
+
+    font-size: 0.92rem;
+  }
+}
+
+/* =========================================
+   HERO REGISTER BUTTON
+========================================= */
+
+.ite-career-hero-action {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-top: 30px;
+}
+
+.ite-career-hero-register {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 13px 20px;
+
+  border: 2px solid #ffffff;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #195470;
+
+  font-size: 0.92rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.12);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.ite-career-hero-register:hover {
+  background: #f1f8fa;
+
+  color: #153f60;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 22px rgba(0, 0, 0, 0.16);
+}
+
+.ite-career-hero-register:active {
+  transform: translateY(0);
+}
+
+.ite-career-hero-register svg {
+  flex-shrink: 0;
+}
+
+.ite-career-hero-action-text {
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 0.86rem;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .ite-career-hero-action {
+    width: 100%;
+
+    margin-top: 25px;
+  }
+
+  .ite-career-hero-register {
+    width: 100%;
+
+    padding: 12px 16px;
+  }
+
+  .ite-career-hero-action-text {
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 0.8rem;
+  }
+}
