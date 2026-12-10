@@ -1,0 +1,198 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+.career-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    background: #fff0f5;
+    overflow: hidden;
+    width: 100%;
+    max-width: 100%;
+    min-height: 480px;
+    isolation: isolate;
+}
+
+/* Left content */
+
+.career-banner-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 25px 85px 45px;
+    z-index: 2;
+    text-align: left;
+}
+
+.career-banner-label {
+    display: inline-block;
+    background: #fbd0e0;
+    color: #b9215b;
+    border-radius: 30px;
+    padding: 8px 18px;
+    margin-bottom: 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* Override existing global heading styles */
+
+.career-banner .career-banner-title {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(48px, 5.5vw, 85px);
+    font-weight: 700;
+    line-height: 0.95;
+    color: #c52268;
+    text-align: left;
+    margin: 0 0 18px;
+}
+
+.career-banner .career-banner-subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(25px, 2.7vw, 38px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #b9215b;
+    text-align: left;
+    margin: 0 0 20px;
+}
+
+.career-banner-content p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #49343e;
+    text-align: left;
+    margin-bottom: 25px;
+    max-width: 450px;
+}
+
+/* Image */
+
+.career-banner-photo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #fff0f5;
+    min-width: 0;
+}
+
+.career-banner-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Curved pink transition */
+
+.career-banner-curve {
+    position: absolute;
+    top: 0;
+    left: -1px;
+    width: 12%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Buttons */
+
+.career-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.career-opening-btn,
+.career-life-btn {
+    display: inline-block;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.career-opening-btn {
+    background: #d62976;
+    border: 1px solid #d62976;
+    color: white;
+}
+
+.career-opening-btn:hover {
+    background: #b9215b;
+    color: white;
+}
+
+.career-life-btn {
+    border: 1px solid #d62976;
+    color: #b9215b;
+    background: transparent;
+}
+
+.career-life-btn:hover {
+    background: #d62976;
+    color: white;
+}
+
+/* Decorations */
+
+.career-banner-heart {
+    position: absolute;
+    bottom: 12px;
+    right: 20px;
+    width: 170px;
+    pointer-events: none;
+}
+
+.career-banner-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 45px;
+    pointer-events: none;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    .career-banner {
+        grid-template-columns: 1fr;
+    }
+
+    .career-banner-content {
+        padding: 40px 25px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .career-banner .career-banner-title,
+    .career-banner .career-banner-subtitle,
+    .career-banner-content p {
+        text-align: center;
+    }
+
+    .career-banner-actions {
+        justify-content: center;
+    }
+
+    .career-banner-photo {
+        padding: 0 20px 45px;
+    }
+
+    .career-banner-curve,
+    .career-banner-heart {
+        display: none;
+    }
+
+    .career-banner-wave {
+        height: 25px;
+    }
+}

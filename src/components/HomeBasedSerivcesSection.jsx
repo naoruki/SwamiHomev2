@@ -7,13 +7,16 @@ const DaycareService = () => (
     </Container>
     <div className="box mb-3">
       <div className="row" id="home-medical">
-        <h2>Home Medical & Home Nursing Services</h2>
+        <h2>Home Medical &amp; Home Nursing Services</h2>
+
         <p>
-          Home Medical & Home Nursing continue to provide service to the client
-          who are homebound.
+          Our Home Medical and Home Nursing Services provide medical and nursing
+          care to homebound clients, supporting their health and well-being in
+          the comfort of their own homes.
         </p>
+
         <h5>Service Boundaries</h5>
-        <p>
+        <div>
           <ul>
             <li>Sembawang</li>
             <li>Admiralty</li>
@@ -21,36 +24,62 @@ const DaycareService = () => (
             <li>Woodlands</li>
             <li>Chong Pang</li>
             <li>Yishun</li>
-            <li>Ang Mo Kio</li>
             <li>Khatib</li>
-            <li>Yio Chu Kang</li>
-            <li>Kranji</li>
-            <li>Yew Tee</li>
           </ul>
-        </p>
-        <h5>Service Targets</h5>
-        <p>Homebound clients who require nursing care</p>
+        </div>
 
-        <h5>Service Model(Home Medical)</h5>
+        <h5>Service Targets</h5>
+        <p>Homebound clients who require medical and/or nursing care.</p>
+
+        <h5>Service Model (Home Medical)</h5>
         <p>
-          <ul>
-            <li>Regular Medical Review &amp; Prescription of medication</li>
-            <li>Maximum 2 visits per month</li>
-            <li>Management of Uncomplicated Medical Problems</li>
-            <li>Referrals to other Health Care professionals when necessary</li>
-          </ul>
+          Our doctors and registered nurses provide medical care and management
+          to support the healthcare needs of homebound clients.
         </p>
+
+        <div>
+          <ul>
+            <li>Assessment and review of clients' health status</li>
+            <li>
+              Ordering and reviewing diagnostic tests, including chest X-rays
+              and blood tests
+            </li>
+            <li>Prescription of medications</li>
+            <li>
+              Referral to other healthcare professionals, including nurses for
+              nursing interventions and therapists for rehabilitation
+              interventions
+            </li>
+          </ul>
+        </div>
+
         <h5>Service Model (Home Nursing)</h5>
         <p>
-          <ul>
-            <li>Wound management</li>
-            <li>Change of nasogastric tube &amp; urine catheter</li>
-            <li>Blood pressures and glucose monitoring</li>
-            <li>Care giving teaching</li>
-            <li>Injection</li>
-            <li>Supervision of medication</li>
-          </ul>
+          Our nursing team provides personalised nursing care to support clients
+          and their caregivers in managing their healthcare needs at home.
         </p>
+
+        <div>
+          <ul>
+            <li>
+              Monitoring of clients' general health conditions, including blood
+              glucose and blood pressure monitoring
+            </li>
+            <li>
+              Medication management, including pre-packing of oral medications
+              and preparation of insulin
+            </li>
+            <li>Administration of injections and loading of insulin</li>
+            <li>
+              Nasogastric tube (NGT) replacement and percutaneous endoscopic
+              gastrostomy (PEG) tube management
+            </li>
+            <li>Male and female urinary catheter replacement and management</li>
+            <li>Wound and stoma care</li>
+            <li>Client and/or caregiver education and training</li>
+          </ul>
+        </div>
+
         <hr />
       </div>
       <div className="row" id="Home-Help-Services">
@@ -66,15 +95,13 @@ const DaycareService = () => (
         <h4>Service Boundaries</h4>
         <p>
           <ul>
-            <li>Ang Mo Kio</li>
-            <li>Upper Thomson</li>
-            <li>Bishan</li>
-            <li>Shunfu</li>
             <li>Yishun</li>
+
             <li>Sembawang</li>
             <li>Admiralty</li>
             <li>Woodlands</li>
             <li>Marsiling</li>
+            <li>Canberra</li>
           </ul>
         </p>
 
@@ -83,9 +110,6 @@ const DaycareService = () => (
           <ul>
             <li>Meals-on-Wheels Assistance</li>
             <li>Medical Escort Assistance</li>
-            <li>House Keeping Assistance</li>
-            <li>Personal Grooming Assistance</li>
-            <li>Laundry</li>
           </ul>
         </p>
         <p></p>

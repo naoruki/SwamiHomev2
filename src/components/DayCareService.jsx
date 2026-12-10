@@ -16,10 +16,6 @@ const DaycareService = () => (
         <h5>Service Boundaries</h5>
         <p>
           <ul>
-            <li>Ang Mo Kio</li>
-            <li>Upper Thomson</li>
-            <li>Bishan</li>
-            <li>Shunfu</li>
             <li>Yishun</li>
             <li>Sembawang</li>
             <li>Admiralty</li>
@@ -54,10 +50,6 @@ const DaycareService = () => (
         <h4>Service Boundaries</h4>
         <p>
           <ul>
-            <li>Ang Mo Kio</li>
-            <li>Upper Thomson</li>
-            <li>Bishan</li>
-            <li>Shunfu</li>
             <li>Yishun</li>
             <li>Sembawang</li>
             <li>Admiralty</li>
