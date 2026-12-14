@@ -10,6 +10,7 @@ const committeeMembers = [
   { name: 'Vijay Das', role: 'Committee Member' },
   { name: 'Aurobind Yap', role: 'Committee Member' },
   { name: 'Govind Yap', role: 'Committee Member' },
+  { name: 'Dyan Tham', role: 'Committee Member' },
 ];
 
 const staffAttendance = [

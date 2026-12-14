@@ -1,0 +1,305 @@
+/* =========================
+   Gallery Page
+========================= */
+
+.event-gallery-page {
+  --gallery-primary: #983454;
+  --gallery-text: #302633;
+  --gallery-background: #fffcfa;
+
+  background: var(--gallery-background);
+  padding-bottom: 60px;
+  min-height: 70vh;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.gallery-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    #fce7e7 0%,
+    #fff7ef 50%,
+    #fbe4dc 100%
+  );
+  padding: 55px 20px 110px;
+  text-align: center;
+}
+
+.gallery-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.gallery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  color: var(--gallery-primary);
+}
+
+.gallery-heading h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  color: var(--gallery-primary) !important;
+  margin: 0;
+}
+
+.gallery-heading svg {
+  transform: rotate(-10deg);
+  flex-shrink: 0;
+}
+
+.gallery-heading-divider {
+  width: 180px;
+  height: 2px;
+  margin: 18px auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d58c98,
+    transparent
+  );
+}
+
+.gallery-hero p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #655b60;
+  margin: 0;
+}
+
+/* Decorative Shapes */
+
+.gallery-decoration {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.decoration-left {
+  width: 300px;
+  height: 300px;
+  background: #f3b9c6;
+  opacity: 0.25;
+  top: -180px;
+  left: -80px;
+}
+
+.decoration-right {
+  width: 350px;
+  height: 350px;
+  background: #f3d5ad;
+  opacity: 0.25;
+  top: -200px;
+  right: -100px;
+}
+
+/* Bottom Wave */
+
+.gallery-wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  pointer-events: none;
+}
+
+/* =========================
+   Category Filters
+========================= */
+
+.gallery-filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 32px 0 45px;
+}
+
+.gallery-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 11px 24px;
+  border-radius: 50px;
+
+  background: #fcf0ef !important;
+  border: 1px solid #efd7db !important;
+  color: #583342 !important;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.gallery-filter-btn svg {
+  color: var(--gallery-primary);
+}
+
+.gallery-filter-btn:hover {
+  background: #f4dce2 !important;
+  transform: translateY(-2px);
+}
+
+.gallery-filter-btn.active {
+  background: var(--gallery-primary) !important;
+  border-color: var(--gallery-primary) !important;
+  color: #ffffff !important;
+}
+
+.gallery-filter-btn.active svg {
+  color: #ffffff;
+}
+
+.gallery-filter-btn:focus-visible {
+  outline: 3px solid #d58c98;
+  outline-offset: 4px;
+}
+
+/* =========================
+   Event Header
+========================= */
+
+.gallery-event-section {
+  margin-bottom: 55px;
+}
+
+.gallery-event-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gallery-event-category {
+  display: inline-block;
+  padding: 5px 15px;
+  margin-bottom: 12px;
+
+  border-radius: 30px;
+  background: #f6e5e9;
+  color: var(--gallery-primary);
+
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.gallery-event-header h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  color: var(--gallery-primary) !important;
+  margin-bottom: 12px;
+}
+
+.gallery-event-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #786b71;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.gallery-event-header p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #655b60;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.gallery-empty {
+  text-align: center;
+  padding: 65px 20px;
+  color: #786b71;
+}
+
+.gallery-empty svg {
+  color: var(--gallery-primary);
+  margin-bottom: 20px;
+}
+
+.gallery-empty h3 {
+  font-size: 1.3rem;
+  color: var(--gallery-primary);
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (min-width: 1600px) {
+  .gallery-hero {
+    padding-top: 75px;
+    padding-bottom: 130px;
+  }
+
+  .gallery-hero p {
+    font-size: 1.25rem;
+  }
+
+  .gallery-filter-btn {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .gallery-hero {
+    padding: 40px 15px 85px;
+  }
+
+  .gallery-heading {
+    gap: 12px;
+  }
+
+  .gallery-heading svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .gallery-hero p {
+    font-size: 0.95rem;
+  }
+
+  .gallery-wave {
+    height: 55px;
+  }
+
+  .gallery-filters {
+    gap: 10px;
+    margin: 25px 0 35px;
+  }
+
+  .gallery-filter-btn {
+    padding: 9px 15px;
+    font-size: 0.85rem;
+    gap: 7px;
+  }
+
+  .gallery-filter-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .gallery-event-header p {
+    font-size: 0.95rem;
+  }
+}

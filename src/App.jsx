@@ -3,6 +3,7 @@ import {
   Routes,
   Route,
   useLocation,
+  Navigate,
 } from "react-router-dom";
 
 import { useEffect, useState } from "react";
@@ -21,7 +22,6 @@ import Founder from "./pages/FounderPage.jsx";
 import ManageCom from "./pages/ManagementCommittee.jsx";
 import PDPA from "./pages/PDPApage.jsx";
 
-import NotFound from "./pages/404.jsx";
 import TenderPage from "./pages/TenderPage.jsx";
 
 import ResidentialServicesPage from "./pages/ResidentialServicePage.jsx";
@@ -37,7 +37,6 @@ import LoadingOverlay from "./components/LoadingOverlay.jsx";
 import NameCard from "./pages/NameCard.jsx";
 
 import CurrentEvents from "./pages/CurrentEventsPage.jsx";
-import PastEventsPage from "./pages/PastEvents.jsx";
 import Gallery from "./pages/GalleryPage.jsx";
 import ActivtiesPage from "./pages/ActivitiesPage.jsx";
 import PublicationPage from "./pages/PublicationPage.jsx";
@@ -191,11 +190,6 @@ function AppContent() {
           />
 
           <Route
-            path="past-events"
-            element={<PastEventsPage />}
-          />
-
-          <Route
             path="gallery"
             element={<Gallery />}
           />
@@ -229,12 +223,12 @@ function AppContent() {
 
 
         {/* =====================================
-            404 PAGE
+            404 - REDIRECT TO HOMEPAGE
         ====================================== */}
 
         <Route
           path="*"
-          element={<NotFound />}
+          element={<Navigate to="/" replace />}
         />
 
       </Routes>

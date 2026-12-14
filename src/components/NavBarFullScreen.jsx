@@ -1,160 +1,201 @@
 import { Navbar, Nav, NavDropdown, Container } from "react-bootstrap";
+import { useEffect, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import {
+  InstagramLogoIcon,
+  FacebookLogoIcon,
+} from "@phosphor-icons/react";
+
 import Logo from "../assets/logo.png";
 import HoverNavDropdown from "./HoverNavDropdown";
-import { useEffect } from "react";
-import { InstagramLogoIcon, FacebookLogoIcon } from "@phosphor-icons/react";
 import "../styles/DropdownHover.css";
-import { Link } from "react-router-dom";
+
+const navigation = [
+  {
+    title: "About Us",
+    id: "about-dropdown",
+    items: [
+      ["About Us", "/about-us"],
+      ["Our Journey", "/about-us/#our-journey"],
+      ["Our Founder", "/founder"],
+      ["Organization Structure", "/organization"],
+      ["Management Committee", "/management-committee"],
+      ["Annual Report", "/annual-report"],
+      ["Privacy Policy", "/Privacy-Policy"],
+    ],
+  },
+  {
+    title: "Services",
+    id: "services-dropdown",
+    items: [
+      ["Residential Services", "/residential-services"],
+      ["Day Care Services", "/daycare-services"],
+      ["Home-Care Services", "/home-based-services"],
+      ["Therapy Services", "/therapy"],
+    ],
+  },
+  {
+    title: "Community Life",
+    id: "community-dropdown",
+    items: [
+      ["Activities & Programs", "/Activities"],
+      ["Awards & Recognitions", "/awards"],
+      ["Events & Highlights", "/events-highlights"],
+    ],
+  },
+  {
+    title: "Media",
+    id: "media-dropdown",
+    items: [
+      ["What's happening", "/events-notices"],
+      ["Photo Gallery", "/gallery"],
+      ["Publications", "/publications"],
+    ],
+  },
+  {
+    title: "Get Involved",
+    id: "careers-dropdown",
+    items: [
+      ["Careers", "/career"],
+      ["Donate", "/donate"],
+      ["Volunteer", "/volunteer"],
+      ["Meal on Wheels Volunteer", "/meal-delivery-volunteers"],
+      ["Tender", "/tender"],
+    ],
+  },
+  {
+    title: "Community Resources",
+    id: "community-resources-dropdown",
+    items: [
+      ["Information & Resources", "/community-resources"],
+    ],
+  },
+];
 
 function NavBar() {
+  const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
+
   useEffect(() => {
     const handleScroll = () => {
-      const navbar = document.getElementById("fullscreen-navbar");
-
-      if (!navbar) return;
-
-      if (window.scrollY > 0) {
-        navbar.classList.add("scrolled");
-      } else {
-        navbar.classList.remove("scrolled");
-      }
+      setScrolled(window.scrollY > 20);
     };
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    handleScroll();
+
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
+
+    return () =>
+      window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
     <Navbar
       expand="lg"
-      className="d-none d-lg-flex sticky-navbar fullscreen-navbar"
       id="fullscreen-navbar"
+      className={`d-none d-lg-flex sticky-navbar fullscreen-navbar ${
+        scrolled ? "scrolled" : ""
+      }`}
     >
-      <Container fluid className="px-4">
-        <Navbar.Brand as={Link} to="/">
-          <div className="d-flex align-items-center">
+      <Container fluid className="navbar-wrapper">
+
+        {/* Brand and social media */}
+        <div className="navbar-top">
+
+          <Navbar.Brand as={Link} to="/" className="swami-brand">
             <img
               src={Logo}
-              alt="Logo"
-              style={{ width: "70px", marginRight: "10px" }}
+              alt="SWAMI Home"
+              className="swami-logo"
             />
-            <span className="brand-text-small d-none d-xl-inline">
+
+            <div className="brand-divider" />
+
+            <div className="swami-brand-name">
               SUNSHINE WELFARE ACTION MISSION
-            </span>
-          </div>
-        </Navbar.Brand>
+            </div>
+          </Navbar.Brand>
 
-        <Navbar.Toggle aria-controls="navbar-nav" />
+          <div className="navbar-actions">
 
-        <Navbar.Collapse id="navbar-nav">
-          <Nav className="ms-auto align-items-center">
-            <HoverNavDropdown title="About Us" id="about-dropdown">
-              <NavDropdown.Item href="/about-us">About Us</NavDropdown.Item>
-              <NavDropdown.Item href="/about-us/#our-journey">
-                Our Journey
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/founder">Our Founder</NavDropdown.Item>
-              <NavDropdown.Item href="/organization">
-                Organization Structure
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/management-committee">
-                Management Committee
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/annual-report">
-                Annual Report
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/Privacy-Policy">
-                Privacy Policy
-              </NavDropdown.Item>
-            </HoverNavDropdown>
-
-            <HoverNavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item href="/residential-services">
-                Residential Services
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/daycare-services">
-                Day Care Services
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/home-based-services">
-                Home-Care Services
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/therapy">
-                Therapy Services
-              </NavDropdown.Item>
-            </HoverNavDropdown>
-
-            <HoverNavDropdown title="Community Life" id="community-dropdown">
-              <NavDropdown.Item href="/Activities">
-                Activities & Programs
-              </NavDropdown.Item>
-              {/* <NavDropdown.Item href="/Facilities">
-                Facilities
-              </NavDropdown.Item> */}
-              {/* <NavDropdown.Item href="/Virtual-Tour">
-                Virtual Tour
-              </NavDropdown.Item> */}
-              <NavDropdown.Item href="/awards">
-                Awards & Recognitions
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/events-highlights">
-                Events & Highlights
-              </NavDropdown.Item>
-            </HoverNavDropdown>
-
-            <HoverNavDropdown title="Media" id="media-dropdown">
-              <NavDropdown.Item href="/events-notices">
-                What's happening
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/past-events">
-                Past Event Notices
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/gallery">Photo Gallery</NavDropdown.Item>
-              <NavDropdown.Item href="/publications">
-                Publications
-              </NavDropdown.Item>
-            </HoverNavDropdown>
-
-            <HoverNavDropdown title="Get Involved" id="careers-dropdown">
-              <NavDropdown.Item href="/career">Careers</NavDropdown.Item>
-              <NavDropdown.Item href="/donate">Donate</NavDropdown.Item>
-              <NavDropdown.Item href="/volunteer">Volunteer</NavDropdown.Item>
-              <NavDropdown.Item href="/meal-delivery-volunteers">
-                Meal on Wheels Volunteer
-              </NavDropdown.Item>
-              <NavDropdown.Item href="/tender">Tender</NavDropdown.Item>
-            </HoverNavDropdown>
-
-            <HoverNavDropdown
-              title="Community Resources"
-              id="community-resources-dropdown"
-            >
-              <NavDropdown.Item href="/community-resources">
-                Information & Resources
-              </NavDropdown.Item>
-            </HoverNavDropdown>
-            <Nav.Link as={Link} to="/contact-us">
-              Contact Us
-            </Nav.Link>
-
-            <Nav.Link
+            <a
               href="https://www.facebook.com/profile.php?id=61552785959134"
               target="_blank"
               rel="noopener noreferrer"
-              className="p-0 ms-3"
+              className="social-link facebook-link"
+              aria-label="Facebook"
             >
-              <FacebookLogoIcon size={30} weight="fill" />
-            </Nav.Link>
+              <FacebookLogoIcon size={23} weight="fill" />
+            </a>
 
-            <Nav.Link
+            <a
               href="https://www.instagram.com/savvysilverstars/"
               target="_blank"
               rel="noopener noreferrer"
-              className="p-0 ms-3"
+              className="social-link instagram-link"
+              aria-label="Instagram"
             >
-              <InstagramLogoIcon size={30} weight="fill" />
+              <InstagramLogoIcon size={23} weight="fill" />
+            </a>
+
+            <Link to="/donate" className="navbar-donate">
+              Donate Now
+            </Link>
+
+          </div>
+        </div>
+
+        {/* Main navigation */}
+        <div className="navbar-bottom">
+
+          <Nav className="main-navigation">
+
+            {navigation.map((menu) => {
+              const isActive = menu.items.some(
+                ([, path]) =>
+                  path.split("#")[0].replace(/\/$/, "").toLowerCase() ===
+                  location.pathname.replace(/\/$/, "").toLowerCase()
+              );
+
+              return (
+                <div
+                  key={menu.id}
+                  className={`navigation-item ${
+                    isActive ? "navigation-active" : ""
+                  }`}
+                >
+                  <HoverNavDropdown
+                    title={menu.title}
+                    id={menu.id}
+                  >
+                    {menu.items.map(([label, path]) => (
+                      <NavDropdown.Item
+                        key={path}
+                        as={Link}
+                        to={path}
+                      >
+                        {label}
+                      </NavDropdown.Item>
+                    ))}
+                  </HoverNavDropdown>
+                </div>
+              );
+            })}
+
+            <Nav.Link
+              as={NavLink}
+              to="/contact-us"
+              className="contact-navigation"
+            >
+              Contact Us
             </Nav.Link>
+
           </Nav>
-        </Navbar.Collapse>
+
+        </div>
+
       </Container>
     </Navbar>
   );

@@ -1,0 +1,418 @@
+/* ========================================
+   MOBILE NAVBAR
+======================================== */
+
+#mobile-navbar,
+.swami-mobile-offcanvas {
+  --mobile-primary: #873c70;
+  --mobile-primary-dark: #6c2857;
+  --mobile-background: #fdf7f5;
+  --mobile-hover: #f8edf4;
+  --mobile-text: #302735;
+  --mobile-border: #eee4e7;
+}
+
+#mobile-navbar {
+  width: 100%;
+  padding: 10px 0;
+  background-color: var(--mobile-background);
+  border-bottom: 1px solid var(--mobile-border);
+  transition: background-color 0.3s ease,
+              box-shadow 0.3s ease;
+  z-index: 1030;
+}
+
+#mobile-navbar.scrolled {
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(45, 25, 40, 0.1);
+}
+
+.mobile-navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+}
+
+/* ========================================
+   LOGO AND BRAND
+======================================== */
+
+#mobile-navbar .mobile-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-logo {
+  width: 48px;
+  height: auto;
+  object-fit: contain;
+}
+
+.mobile-brand-name {
+  color: var(--mobile-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+
+/* ========================================
+   HAMBURGER BUTTON
+======================================== */
+
+.mobile-menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  background-color: var(--mobile-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-menu-toggle:hover {
+  background-color: var(--mobile-primary-dark);
+}
+
+/* ========================================
+   OFFCANVAS CONTAINER
+======================================== */
+
+.swami-mobile-offcanvas {
+  --bs-offcanvas-width: min(360px, 92vw);
+
+  background-color: #ffffff;
+  border: none !important;
+}
+
+.swami-mobile-offcanvas .offcanvas-header {
+  padding: 23px 20px;
+  background-color: var(--mobile-background);
+  border-bottom: 1px solid var(--mobile-border);
+}
+
+.mobile-drawer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--mobile-text);
+}
+
+.mobile-drawer-brand img {
+  width: 55px;
+  height: auto;
+}
+
+.mobile-drawer-brand span {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+.swami-mobile-offcanvas .btn-close {
+  padding: 10px;
+  margin-left: 8px;
+  border-radius: 8px;
+  background-color: #f0e4ec;
+  opacity: 0.8;
+}
+
+.swami-mobile-offcanvas .offcanvas-body {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 18px;
+  overflow-y: auto;
+}
+
+/* ========================================
+   NAVIGATION LABEL
+======================================== */
+
+.mobile-menu-label {
+  padding: 0 12px;
+  margin-bottom: 16px;
+  color: #92838d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* ========================================
+   MAIN MENU ITEMS
+======================================== */
+
+.mobile-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 12px;
+  border: none;
+  border-radius: 9px;
+  background-color: transparent;
+  color: var(--mobile-text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.mobile-menu-item > svg {
+  flex-shrink: 0;
+  color: var(--mobile-primary);
+}
+
+.mobile-menu-item span {
+  flex: 1;
+}
+
+.mobile-menu-item:hover,
+.mobile-menu-item.active {
+  background-color: var(--mobile-hover);
+  color: var(--mobile-primary);
+}
+
+.mobile-chevron {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.mobile-chevron.rotated {
+  transform: rotate(180deg);
+}
+
+/* ========================================
+   DROPDOWN CONTENT
+======================================== */
+
+.mobile-menu-content {
+  margin: 5px 0 8px 22px;
+  padding: 3px 0 3px 14px;
+  border-left: 2px solid var(--mobile-border);
+}
+
+.mobile-sub-link {
+  display: block;
+  padding: 12px 10px;
+  border-radius: 6px;
+  color: #5d515b;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+  overflow-wrap: break-word;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.mobile-sub-link:hover,
+.mobile-sub-link.active {
+  background-color: var(--mobile-hover);
+  color: var(--mobile-primary);
+}
+
+.mobile-sub-link.active {
+  font-weight: 600;
+}
+
+/* ========================================
+   SERVICE SUBMENUS
+======================================== */
+
+.mobile-service-group {
+  margin-bottom: 4px;
+}
+
+.mobile-service-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 10px;
+  border: none;
+  border-radius: 7px;
+  background-color: transparent;
+  color: #50434e;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mobile-service-toggle svg {
+  color: var(--mobile-primary);
+}
+
+.mobile-service-toggle:hover,
+.mobile-service-toggle.active {
+  background-color: var(--mobile-hover);
+  color: var(--mobile-primary);
+}
+
+.mobile-service-links {
+  margin: 5px 0 8px 8px;
+  padding: 5px;
+  background-color: #faf6f8;
+  border-radius: 8px;
+}
+
+.mobile-service-links .mobile-sub-link {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.swami-mobile-offcanvas [hidden] {
+  display: none !important;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.mobile-menu-footer {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.mobile-donate-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 15px 20px;
+  background-color: var(--mobile-primary);
+  color: #ffffff;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-donate-button:hover {
+  background-color: var(--mobile-primary-dark);
+  color: #ffffff;
+}
+
+.mobile-social-label {
+  margin-top: 22px;
+  margin-bottom: 12px;
+  color: #92838d;
+  font-size: 12px;
+  text-align: center;
+}
+
+.mobile-social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-bottom: 10px;
+}
+
+.mobile-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.mobile-social.facebook {
+  background-color: #edf2fc;
+  color: #4267b2;
+}
+
+.mobile-social.instagram {
+  background-color: #faedf4;
+  color: #c13584;
+}
+
+.mobile-social.facebook:hover {
+  background-color: #4267b2;
+  color: #ffffff;
+}
+
+.mobile-social.instagram:hover {
+  background-color: #c13584;
+  color: #ffffff;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+#mobile-navbar button:focus-visible,
+.swami-mobile-offcanvas button:focus-visible,
+.swami-mobile-offcanvas a:focus-visible {
+  outline: 2px solid var(--mobile-primary);
+  outline-offset: 3px;
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 360px) {
+  .mobile-navbar-container {
+    padding: 0 12px;
+  }
+
+  .mobile-logo {
+    width: 42px;
+  }
+
+  .mobile-brand-name {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .mobile-menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mobile-drawer-brand span {
+    font-size: 10px;
+  }
+
+  .mobile-drawer-brand img {
+    width: 45px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mobile-navbar *,
+  .swami-mobile-offcanvas * {
+    transition: none !important;
+  }
+}

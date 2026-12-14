@@ -240,3 +240,43 @@
   font-weight: 700;
 }
 
+.floating-buttons-container {
+  position: fixed;
+  right: 0;
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  z-index: 1000;
+}
+
+.floating-buttons-container .floating-button {
+  position: relative;
+  inset: auto;
+  color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+
+/* Floating button colour override */
+button.custom-button.floating-button {
+  background: var(--button-bg, #f49fc1) !important;
+  border-color: var(--button-bg, #f49fc1) !important;
+  color: #ffffff !important;
+}
+
+/* Hover and active states */
+button.custom-button.floating-button:hover,
+button.custom-button.floating-button:active {
+  background: var(--button-hover, #e88aaf) !important;
+  border-color: var(--button-hover, #e88aaf) !important;
+  color: #ffffff !important;
+}
+
+/* Icon and label colours */
+button.custom-button.floating-button .icon,
+button.custom-button.floating-button .label,
+button.custom-button.floating-button svg {
+  color: #ffffff !important;
+}
