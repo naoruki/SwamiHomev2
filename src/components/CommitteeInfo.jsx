@@ -1,52 +1,89 @@
+import { UserIcon } from "@phosphor-icons/react";
+import "../styles/CommitteeCards.css";
+
 const committeeMembers = [
-  { name: 'Yap Boon Phye', role: 'President' },
-  { name: 'Tan Ngian Kwang', role: 'Honorary Secretary' },
-  { name: 'Kenny Tan', role: 'Honorary Treasurer' },
-  { name: 'Wendy Boon', role: 'Committee Member' },
-  { name: 'Ramon Quek', role: 'Committee Member' },
-  { name: 'R Munggam', role: 'Committee Member' },
-  { name: 'K. Ravintheran', role: 'Committee Member' },
-  { name: 'Anthony Bong', role: 'Committee Member' },
-  { name: 'Vijay Das', role: 'Committee Member' },
-  { name: 'Aurobind Yap', role: 'Committee Member' },
-  { name: 'Govind Yap', role: 'Committee Member' },
-  { name: 'Dyan Tham', role: 'Committee Member' },
+  { name: "Yap Boon Phye", role: "President" },
+  { name: "Tan Ngian Kwang", role: "Honorary Secretary" },
+  { name: "Kenny Tan", role: "Honorary Treasurer" },
+  { name: "Wendy Boon", role: "Committee Member" },
+  { name: "Ramon Quek", role: "Committee Member" },
+  { name: "R Munggam", role: "Committee Member" },
+  { name: "K. Ravintheran", role: "Committee Member" },
+  { name: "Anthony Bong", role: "Committee Member" },
+  { name: "Vijay Das", role: "Committee Member" },
+  { name: "Aurobind Yap", role: "Committee Member" },
+  { name: "Govind Yap", role: "Committee Member" },
+  { name: "Dylan Tham", role: "Committee Member" },
 ];
 
 const staffAttendance = [
-  { name: 'Hans Goh', role: 'Executive Director' },
-  { name: 'Lucas Seah', role: 'Assistant Executive Director' },
-  { name: 'Chen Zhen Zhen', role: 'Assistant Executive Director/Finance' },
+  { name: "Hans Goh", role: "Executive Director" },
+  { name: "Lucas Seah", role: "Assistant Executive Director" },
+  {
+    name: "Chen Zhen Zhen",
+    role: "Assistant Executive Director/Finance",
+  },
 ];
 
-const slugify = (text) => text.toLowerCase().replace(/[^a-z0-9]/g, '-');
+const slugify = (text) =>
+  text.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 const CommitteeCards = () => {
-  const president = committeeMembers.filter((m) => m.role === 'President');
-  const honorary = committeeMembers.filter((m) => m.role.includes('Honorary'));
-  const members = committeeMembers.filter((m) => m.role === 'Committee Member');
-
   const renderCards = (group) =>
-    group.map((member, index) => {
+    group.map((member) => {
+      const isPresident = member.role === "President";
+
+      const isHonorary = member.role.includes("Honorary");
+
       const uniqueClass = `card-${slugify(member.name)}`;
+
       return (
-        <div key={index} className={`card-com ${uniqueClass}`}>
-          <p><b>{member.name}</b></p>
-          <p>{member.role}</p>
+        <div
+          key={member.name}
+          className={`card-com ${uniqueClass}
+            ${isPresident ? "president-card" : ""}
+            ${isHonorary ? "honorary-card" : ""}`}
+        >
+          <div className="committee-icon">
+            <UserIcon size={28} weight="regular" />
+          </div>
+
+          <h4 className="committee-name">
+            {member.name}
+          </h4>
+
+          <p className="committee-role">
+            {member.role}
+          </p>
         </div>
       );
     });
 
   return (
     <div className="card-container-com">
-      <div className="card-row-com">{renderCards(president)}</div>
-      <div className="card-row-com">{renderCards(honorary)}</div>
-      <div className="card-row-com">{renderCards(members)}</div>
+      {/* Committee Members */}
+      <section className="committee-members-section">
+        <div className="committee-section-heading">
+          <h2>Committee Members</h2>
+          <span className="committee-heading-line" />
+        </div>
 
-      <div className="staff-attendance-section">
-        <h3 className="staff-attendance-title">Staff In Attendance</h3>
-        <div className="card-row-com">{renderCards(staffAttendance)}</div>
-      </div>
+        <div className="card-row-com committee-grid">
+          {renderCards(committeeMembers)}
+        </div>
+      </section>
+
+      {/* Staff In Attendance */}
+      <section className="staff-attendance-section">
+        <div className="committee-section-heading">
+          <h2>Staff in Attendance</h2>
+          <span className="committee-heading-line" />
+        </div>
+
+        <div className="card-row-com staff-grid">
+          {renderCards(staffAttendance)}
+        </div>
+      </section>
     </div>
   );
 };

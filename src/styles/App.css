@@ -242,7 +242,7 @@
 
 .floating-buttons-container {
   position: fixed;
-  right: 0;
+  right:20px;
   bottom: 30px;
   display: flex;
   flex-direction: column;

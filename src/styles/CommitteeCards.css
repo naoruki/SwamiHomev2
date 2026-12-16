@@ -1,0 +1,393 @@
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.card-container-com {
+  --committee-primary: #84396e;
+  --committee-border: #eadce4;
+
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 45px 24px 60px;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.committee-section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card-container-com .committee-section-heading h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000 !important;
+  margin: 0 0 12px;
+}
+
+.committee-heading-line {
+  display: block;
+  width: 45px;
+  height: 3px;
+  border-radius: 10px;
+  background-color: #b56b92;
+  margin: 0 auto;
+}
+
+/* =========================================
+   CARD GRID
+========================================= */
+
+.card-container-com .card-row-com {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  margin: 0;
+}
+
+/* =========================================
+   COMMITTEE CARDS
+========================================= */
+
+.card-container-com .card-com {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 160px;
+  padding: 24px 16px;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+  border: 1px solid var(--committee-border);
+  border-radius: 14px;
+
+  text-align: center;
+  color: #000000 !important;
+
+  box-shadow: 0 3px 10px rgba(70, 35, 55, 0.03);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.card-container-com .card-com:hover {
+  transform: translateY(-4px);
+  border-color: #c797b5;
+  box-shadow: 0 8px 20px rgba(70, 35, 55, 0.08);
+}
+
+/* =========================================
+   PROFILE ICON
+========================================= */
+
+.card-container-com .committee-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #f7edf3;
+  color: var(--committee-primary) !important;
+
+  border-radius: 50%;
+  margin-bottom: 14px;
+}
+
+/* =========================================
+   NAME AND ROLE
+========================================= */
+
+.card-container-com .committee-name {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #000000 !important;
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+
+.card-container-com .committee-role {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000000 !important;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   PRESIDENT CARD
+========================================= */
+
+.card-container-com .president-card {
+  background-color: #f0dce9 !important;
+  border: 2px solid #84396e !important;
+  min-height: 190px;
+}
+
+.card-container-com .president-card .committee-icon {
+  background-color: #84396e !important;
+  color: #ffffff !important;
+  width: 60px;
+  height: 60px;
+}
+
+.card-container-com .president-card .committee-name {
+  color: #000000 !important;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.card-container-com .president-card .committee-role {
+  color: #000000 !important;
+  font-weight: 500;
+}
+
+/* =========================================
+   HONORARY SECRETARY AND TREASURER
+========================================= */
+
+.card-container-com .honorary-card {
+  background-color: #faf5f8 !important;
+  min-height: 190px;
+}
+
+.card-container-com .honorary-card .committee-name {
+  color: #000000 !important;
+}
+
+.card-container-com .honorary-card .committee-role {
+  color: #000000 !important;
+  font-weight: 500;
+}
+
+/* =========================================
+   DESKTOP CARD ARRANGEMENT
+========================================= */
+
+@media (min-width: 768px) {
+  .committee-grid .president-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .committee-grid .card-tan-ngian-kwang {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .committee-grid .card-kenny-tan {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
+
+/* =========================================
+   STAFF IN ATTENDANCE
+========================================= */
+
+.card-container-com .staff-attendance-section {
+  margin-top: 45px;
+  padding: 35px 25px;
+  background-color: #faf7f2;
+  border-radius: 18px;
+}
+
+.card-container-com .staff-attendance-title {
+  color: #000000 !important;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.card-container-com .staff-grid .card-com {
+  border-color: #eee6e1;
+  background-color: #ffffff;
+}
+
+.card-container-com .staff-grid .committee-icon {
+  background-color: #f3ede7;
+  color: #927969 !important;
+}
+
+.card-container-com .staff-grid .committee-name,
+.card-container-com .staff-grid .committee-role {
+  color: #000000 !important;
+}
+
+/* =========================================
+   TABLET VIEW
+========================================= */
+
+@media (max-width: 991px) {
+  .card-container-com {
+    padding: 35px 20px 45px;
+  }
+
+  .card-container-com .card-row-com {
+    gap: 15px;
+  }
+
+  .card-container-com .committee-name {
+    font-size: 16px;
+  }
+
+  .card-container-com .committee-role {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE VIEW
+========================================= */
+
+@media (max-width: 767px) {
+  .card-container-com {
+    padding: 28px 15px 35px;
+  }
+
+  .committee-section-heading {
+    margin-bottom: 22px;
+  }
+
+  .card-container-com .committee-section-heading h2 {
+    font-size: 23px;
+    color: #000000 !important;
+  }
+
+  .card-container-com .card-row-com {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .card-container-com .card-com {
+    padding: 18px 10px;
+    min-height: 140px;
+    border-radius: 12px;
+  }
+
+  /* President occupies the full first row */
+
+  .card-container-com .president-card {
+    grid-column: 1 / -1;
+    min-height: 165px;
+  }
+
+  .card-container-com .president-card .committee-name {
+    font-size: 18px;
+  }
+
+  .card-container-com .honorary-card {
+    min-height: 155px;
+  }
+
+  .card-container-com .committee-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 10px;
+  }
+
+  .card-container-com .committee-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .card-container-com .committee-name {
+    font-size: 15px;
+    color: #000000 !important;
+  }
+
+  .card-container-com .committee-role {
+    font-size: 12px;
+    color: #000000 !important;
+  }
+
+  /* Centre the last card if the row is incomplete */
+
+  .committee-grid .card-com:last-child:nth-child(even) {
+    grid-column: 1 / -1;
+    width: calc((100% - 12px) / 2);
+    justify-self: center;
+  }
+
+  /* Staff section */
+
+  .card-container-com .staff-attendance-section {
+    margin-top: 30px;
+    padding: 25px 15px;
+    border-radius: 14px;
+  }
+
+  .card-container-com .staff-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-container-com .staff-grid .card-com {
+    min-height: 135px;
+  }
+
+  .card-container-com .staff-attendance-title {
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE VIEW
+========================================= */
+
+@media (max-width: 375px) {
+  .card-container-com {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .card-container-com .committee-name {
+    font-size: 14px;
+  }
+
+  .card-container-com .committee-role {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .card-container-com .card-com {
+    transition: none;
+  }
+
+  .card-container-com .card-com:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   FORCE ALL TEXT TO BLACK
+========================================= */
+
+.card-container-com h2,
+.card-container-com h3,
+.card-container-com h4,
+.card-container-com p,
+.card-container-com b,
+.card-container-com .committee-name,
+.card-container-com .committee-role {
+  color: #000000 !important;
+}

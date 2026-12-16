@@ -1,29 +1,27 @@
-import { useState } from "react";
-import "../styles/VisionMission.css"; // Use a separate CSS file for uniqueness
+
+import "../styles/VisionMission.css";
 
 const OurMissionCards = ({ slides }) => {
-  const [activeIndex, setActiveIndex] = useState(null);
-
   return (
-    <div className="custom-card-container">
+    <section className="custom-card-container">
       <div className="custom-card-grid">
         {slides.map((slide, index) => (
-          <div
-            className={`custom-card ${activeIndex === index ? "active" : ""}`}
-            key={index}
-            onClick={() => setActiveIndex(index)}
-          >
+          <article className="custom-card" key={index}>
             <div className="custom-card-content">
-              <h2 className="d-flex align-items-center gap-2">
-                <span>{slide.icon}</span>
-                <span>{slide.heading}</span>
-              </h2>
+              <div className="custom-card-icon" aria-hidden="true">
+                {slide.icon}
+              </div>
+
+              <h2>{slide.heading}</h2>
+
+              <div className="custom-card-divider" />
+
               <p className="slide-text">{slide.text}</p>
             </div>
-          </div>
+          </article>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 
